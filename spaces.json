@@ -21,6 +21,24 @@
           "languages": [
             { "code": "en", "label": "English", "branch": "main", "status": "in-progress" }
           ]
+        },
+        {
+          "name": "Analysing-evaluating-macromolecular-models",
+          "languages": [
+            { "code": "en", "label": "English", "branch": "main", "status": "in-progress" }
+          ]
+        },
+        {
+          "name": "Proteins-domains",
+          "languages": [
+            { "code": "en", "label": "English", "branch": "main", "status": "in-progress" }
+          ]
+        },
+        {
+          "name": "Navigating-alphafold-database",
+          "languages": [
+            { "code": "en", "label": "English", "branch": "main", "status": "in-progress" }
+          ]
         }
       ]
     },

@@ -67,15 +67,21 @@ async function buildRepo(repoConfig) {
   ]);
   const branchNames = new Set(branches.map((b) => b.name));
   const main = repo.default_branch;
+  const defaultLanguage = repoConfig.languages.find((lang) => lang.branch === main);
+  const defaultStatus = defaultLanguage?.status ?? "published";
+
+  if (!STATUSES.has(defaultStatus)) {
+    throw new Error(`${name}: invalid status "${defaultStatus}" for the default language`);
+  }
 
   // The default branch is the English course, served at /en/.
   const translations = [
     {
       code: "en",
       label: "English",
-      status: "published",
+      status: defaultStatus,
       branch: main,
-      course_url: `${SITE}/${name}/en/`,
+      course_url: defaultStatus === "planned" || !repo.has_pages ? null : `${SITE}/${name}/en/`,
       branch_url: `${repo.html_url}/tree/${main}`,
     },
   ];
