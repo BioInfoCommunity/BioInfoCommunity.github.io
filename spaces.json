@@ -24,18 +24,21 @@
         },
         {
           "name": "Analysing-evaluating-macromolecular-models",
+          "image": "https://trainingcontent.embl.org/sites/default/files/book-images/pdbe%20tutorial%20coverpage.png",
           "languages": [
             { "code": "en", "label": "English", "branch": "main", "status": "in-progress" }
           ]
         },
         {
           "name": "Proteins-domains",
+          "image": "https://trainingcontent.embl.org/sites/default/files/book-images/image%20%2820%29.png",
           "languages": [
             { "code": "en", "label": "English", "branch": "main", "status": "in-progress" }
           ]
         },
         {
           "name": "Navigating-alphafold-database",
+          "image": "https://trainingcontent.embl.org/sites/default/files/book-images/cover%20page%20AFDB.png",
           "languages": [
             { "code": "en", "label": "English", "branch": "main", "status": "in-progress" }
           ]
